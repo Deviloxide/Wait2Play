@@ -1,6 +1,676 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "records": [
+    {
+      "title": "TransOcean - The Shipping Company",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "TransOcean 2: Rivals",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Biker Garage: Mechanic Simulator",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Firefighting Simulator - The Squad",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Construction-Simulator 2015 Deluxe Edition",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Bus Simulator 18 - Official map extension",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Bus Simulator 18",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Underground Garage",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "ABRISS - build to destroy",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Tram Simulator Urban Transit",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Railroads Online",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Bus Simulator 21 Next Stop - Gold Edition",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Seafarer: The Ship Sim",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Ranger's Path: National Park Simulator",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Construction Simulator: Gold-Edition",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Storage Hunter Simulator",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Police Simulator: Patrol Officers: Gold Edition",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Firefighting Simulator Ignite",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Astragon: Cyber Monday SimFest Bundle (Humble Bundle)",
+      "end": "2026-12-22T05:00:42.000Z",
+      "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest"
+    },
+    {
+      "title": "Mighty Switch Force! Hose It Down!",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle (Humble Bundle)",
+      "end": "2026-12-03T17:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/shantae-heroic-heroines-holiday-encore"
+    },
+    {
+      "title": "Shantae: Risky's Revenge - Director's Cut",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle (Humble Bundle)",
+      "end": "2026-12-03T17:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/shantae-heroic-heroines-holiday-encore"
+    },
+    {
+      "title": "Spidersaurs",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle (Humble Bundle)",
+      "end": "2026-12-03T17:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/shantae-heroic-heroines-holiday-encore"
+    },
+    {
+      "title": "Mighty Switch Force! Collection",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle (Humble Bundle)",
+      "end": "2026-12-03T17:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/shantae-heroic-heroines-holiday-encore"
+    },
+    {
+      "title": "Shantae and the Pirate's Curse",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle (Humble Bundle)",
+      "end": "2026-12-03T17:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/shantae-heroic-heroines-holiday-encore"
+    },
+    {
+      "title": "RWBY: Arrowfell",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle (Humble Bundle)",
+      "end": "2026-12-03T17:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/shantae-heroic-heroines-holiday-encore"
+    },
+    {
+      "title": "Shantae: Half-Genie Hero Ultimate Edition",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle (Humble Bundle)",
+      "end": "2026-12-03T17:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/shantae-heroic-heroines-holiday-encore"
+    },
+    {
+      "title": "River City Girls",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle (Humble Bundle)",
+      "end": "2026-12-03T17:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/shantae-heroic-heroines-holiday-encore"
+    },
+    {
+      "title": "Shantae and the Seven Sirens",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Shantae & Heroic Heroines Bundle (Humble Bundle)",
+      "end": "2026-12-03T17:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/shantae-heroic-heroines-holiday-encore"
+    },
+    {
+      "title": "Mad Games Tycoon",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Mutant Football League: Dynasty Edition",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Graveyard Keeper",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Mad Tower Tycoon",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Cat Cafe Manager",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "SpeedBall",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "The Invincible",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Shrine's Legacy",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Vertical Kingdom",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Echoes of the Plum Grove",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Punch Club 2: Fast Forward",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Smalland: Survive the Wilds",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Whisper Mountain Outbreak",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Squirrel with a Gun",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Greedland",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Death Relives",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Rogue Labyrinth",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "The Lord of The Rings Return to Moria",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "The Gap",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Vortica",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Teenage Mutant Ninja Turtles: Splintered Fate",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Nullstar: Solus",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Sigilfarer",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Green Hell - Anniversary Edition",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Graphite",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Conjurers",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Curse of Pirates",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Firefly Village",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "The Last Gas Station",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Rebellion Classics Triple Pack",
+      "service": "fanatical_bundle",
+      "start": "2026-11-30",
+      "note": "Build your own Killer Bundle (BundleFestive 2026) (Fanatical)",
+      "end": "2027-01-03T17:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"
+    },
+    {
+      "title": "Blackberry Honey",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "Highway Blossoms",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "Highway Blossoms: Next Exit",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "Night Cascades",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "Fatal Twelve",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "Lilycle Rainbow Stage!!!",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "SeaBed",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "Kindred Spirits on the Roof",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "OshiRabu: Waifus Over Husbandos",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "Please Be Happy",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "Letters From a Rainy Day -Oceans and Lace",
+      "service": "humble_bundle",
+      "start": "2026-11-30",
+      "note": "Holiday Encore 2026: Yuri in Luck: Waifus for Laifus (Humble Bundle)",
+      "end": "2026-12-02T16:58:10.000Z",
+      "url": "https://www.humblebundle.com/games/yuri-in-luck-waifus-for-laifus-holiday-encore-2026"
+    },
+    {
+      "title": "OUTBREAK BREAKER",
+      "service": "other",
+      "start": "2026-11-29"
+    },
+    {
+      "title": "Destiny 2: Beyond Light",
+      "service": "humble_bundle",
+      "start": "2026-11-28",
+      "note": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-01T17:00:34.000Z",
+      "url": "https://www.humblebundle.com/games/destiny-2-expansions-bundle-2026-holiday-encore"
+    },
+    {
+      "title": "Destiny 2: Bungie 30th Anniversary Pack",
+      "service": "humble_bundle",
+      "start": "2026-11-28",
+      "note": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-01T17:00:34.000Z",
+      "url": "https://www.humblebundle.com/games/destiny-2-expansions-bundle-2026-holiday-encore"
+    },
+    {
+      "title": "Destiny 2: The Witch Queen",
+      "service": "humble_bundle",
+      "start": "2026-11-28",
+      "note": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-01T17:00:34.000Z",
+      "url": "https://www.humblebundle.com/games/destiny-2-expansions-bundle-2026-holiday-encore"
+    },
+    {
+      "title": "Destiny 2: Forsaken Pack",
+      "service": "humble_bundle",
+      "start": "2026-11-28",
+      "note": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-01T17:00:34.000Z",
+      "url": "https://www.humblebundle.com/games/destiny-2-expansions-bundle-2026-holiday-encore"
+    },
+    {
+      "title": "Destiny 2: Lightfall",
+      "service": "humble_bundle",
+      "start": "2026-11-28",
+      "note": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-01T17:00:34.000Z",
+      "url": "https://www.humblebundle.com/games/destiny-2-expansions-bundle-2026-holiday-encore"
+    },
+    {
+      "title": "Destiny 2: The Final Shape",
+      "service": "humble_bundle",
+      "start": "2026-11-28",
+      "note": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-01T17:00:34.000Z",
+      "url": "https://www.humblebundle.com/games/destiny-2-expansions-bundle-2026-holiday-encore"
+    },
+    {
+      "title": "Destiny 2: Shadowkeep Pack",
+      "service": "humble_bundle",
+      "start": "2026-11-28",
+      "note": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-01T17:00:34.000Z",
+      "url": "https://www.humblebundle.com/games/destiny-2-expansions-bundle-2026-holiday-encore"
+    },
+    {
+      "title": "Destiny 2: The Edge of Fate",
+      "service": "humble_bundle",
+      "start": "2026-11-28",
+      "note": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-01T17:00:34.000Z",
+      "url": "https://www.humblebundle.com/games/destiny-2-expansions-bundle-2026-holiday-encore"
+    },
+    {
+      "title": "Destiny 2: Renegades",
+      "service": "humble_bundle",
+      "start": "2026-11-28",
+      "note": "Holiday Encore 2026:  Destiny 2: Expansions Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-01T17:00:34.000Z",
+      "url": "https://www.humblebundle.com/games/destiny-2-expansions-bundle-2026-holiday-encore"
+    },
+    {
+      "title": "A Tiny Sticker Tale",
+      "service": "epic",
+      "start": "2026-11-27"
+    },
+    {
+      "title": "Lonely in the Winter",
+      "service": "other",
+      "start": "2026-11-27"
+    },
+    {
+      "title": "Ba Bị",
+      "service": "other",
+      "start": "2026-11-27"
+    },
+    {
+      "title": "Rulebound",
+      "service": "other",
+      "start": "2026-11-27"
+    },
+    {
+      "title": "Mysterious House",
+      "service": "other",
+      "start": "2026-11-27"
+    },
+    {
+      "title": "Abobi's Guide",
+      "service": "other",
+      "start": "2026-11-27",
+      "note": "Creator Day & Black Friday 2026 (Itch.io)",
+      "end": "2026-12-11T16:56:48.000Z",
+      "url": "https://itch.io/s/225969/creator-day-black-friday-2026"
+    },
+    {
+      "title": "Flip 2D",
+      "service": "other",
+      "start": "2026-11-27",
+      "note": "Creator Day & Black Friday 2026 (Itch.io)",
+      "end": "2026-12-11T16:56:48.000Z",
+      "url": "https://itch.io/s/225969/creator-day-black-friday-2026"
+    },
+    {
+      "title": "Wrong Ground",
+      "service": "other",
+      "start": "2026-11-27",
+      "note": "Creator Day & Black Friday 2026 (Itch.io)",
+      "end": "2026-12-11T16:56:48.000Z",
+      "url": "https://itch.io/s/225969/creator-day-black-friday-2026"
+    },
     {
       "title": "Bread and Fred",
       "service": "epic",
@@ -245,6 +915,11 @@
       "note": "Build Your Own Boomer Shooter Bundle (Fanatical)",
       "end": "2026-12-13T15:00:00.000Z",
       "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-boomer-shooter-bundle"
+    },
+    {
+      "title": "Firestone – Idle Clicker Online RPG",
+      "service": "epic",
+      "start": "2026-11-26"
     },
     {
       "title": "Pharaoh: A New Era",
@@ -2019,6 +2694,14 @@
       "start": "2026-11-12",
       "note": "Indie Quest - November Bundle (PlanetPlay)",
       "url": "https://planetplay.com/gb/store/bundle/6af2f731bdeb63ae87e94399/"
+    },
+    {
+      "title": "Pocket Gecko",
+      "service": "fanatical_bundle",
+      "start": "2026-11-12",
+      "note": "Build Your Own Idler Bundle (Fanatical)",
+      "end": "2026-12-17T08:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-idler-bundle"
     },
     {
       "title": "My Lovely Daughter",
@@ -5975,6 +6658,11 @@
       "service": "epic",
       "start": "2026-07-02",
       "steamAppId": 1602540
+    },
+    {
+      "title": "Tim-Tim 2: The Almighty Gnome",
+      "service": "other",
+      "start": "2026-07-02"
     },
     {
       "title": "RollerCoaster Tycoon 3 Complete Edition",
