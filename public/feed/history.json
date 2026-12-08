@@ -1,6 +1,853 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-08",
   "records": [
+    {
+      "title": "Zi",
+      "service": "epic",
+      "start": "2026-12-07"
+    },
+    {
+      "title": "Julai",
+      "service": "epic",
+      "start": "2026-12-07"
+    },
+    {
+      "title": "PAW Patrol Mighty Pups Save Adventure Bay",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "Nickelodeon All-Star Brawl 2",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "NBA BOUNCE",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "Looney Tunes: Wacky World of Sports",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "SpongeBob SquarePants™: The Patrick Star Game",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "Chicken Run: Eggstraction",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "Bluey: The Videogame",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "Nicktoons & The Dice of Destiny",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "DreamWorks Gabby's Dollhouse: Ready to Party",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "Snoopy & The Great Mystery Club",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Outright Games x GameMill BIG Family Fun Bundle (Humble Bundle)",
+      "end": "2026-12-29T05:00:37.000Z",
+      "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle"
+    },
+    {
+      "title": "WORLD END ECONOMiCA episode.03",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "WORLD END ECONOMiCA episode.02",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "Japanese School Life",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "NEKOPARA Vol. 2",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "WORLD END ECONOMiCA episode.01",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "NEKOPARA Vol. 1",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "Memory's Dogma CODE:01",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "KARAKARA",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "NEKOPARA Vol. 0",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "Just Deserts",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "KARAKARA2",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "NEKOPARA Vol. 3",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "NEKOPARA Extra",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "Ninja Girl and the Mysterious Army of Urban Legend Monsters! ~Hunt of the Headless Horseman~",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "Ne no Kami - The Two Princess Knights of Kyoto",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "Ne no Kami - The Two Princess Knights of Kyoto Part 2",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "NEKOPARA Vol. 4",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "Island Diary",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "My Girlfriend's Special Place",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "Nie No Hakoniwa - Dollhouse of Offerings",
+      "service": "humble_bundle",
+      "start": "2026-12-07",
+      "note": "Holiday Encore 2026: Sekai Project 2026 Bundle (Humble Bundle)",
+      "end": "2026-12-10T17:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/sekai-project-2026-holiday-encore-2026"
+    },
+    {
+      "title": "Kukoro: Stream chat games",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "Replay Value: Second Hand Games",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "Cozy Cleaner",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "Too Many Balls",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "Mad Merchant",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "TV Archive: Tidy Up Together",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "Tidy Up the Town",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "Cozy Farm: Tidy Up!",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "Deleted Wiki: Clean Up the Lost Files",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "Tidy Farm",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "VHS Chaos: Tidy Up!",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "Wizard Jars: Tidy Up Together",
+      "service": "fanatical_bundle",
+      "start": "2026-12-07",
+      "note": "Build your own Collect and Organize Bundle (Fanatical)",
+      "end": "2027-01-11T16:10:46.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-collect-and-organize-bundle"
+    },
+    {
+      "title": "HASTE",
+      "service": "humble_bundle",
+      "start": "2026-12-06",
+      "note": "Holiday Encore 2026: Decked Out Collection:Great on Handheld (Humble Bundle)",
+      "end": "2026-12-09T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/decked-out-collection-great-on-handheld-holiday-encore"
+    },
+    {
+      "title": "Nidhogg",
+      "service": "humble_bundle",
+      "start": "2026-12-06",
+      "note": "Holiday Encore 2026: Decked Out Collection:Great on Handheld (Humble Bundle)",
+      "end": "2026-12-09T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/decked-out-collection-great-on-handheld-holiday-encore"
+    },
+    {
+      "title": "Deathbulge: Battle of the Bands",
+      "service": "humble_bundle",
+      "start": "2026-12-06",
+      "note": "Holiday Encore 2026: Decked Out Collection:Great on Handheld (Humble Bundle)",
+      "end": "2026-12-09T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/decked-out-collection-great-on-handheld-holiday-encore"
+    },
+    {
+      "title": "Nidhogg 2",
+      "service": "humble_bundle",
+      "start": "2026-12-06",
+      "note": "Holiday Encore 2026: Decked Out Collection:Great on Handheld (Humble Bundle)",
+      "end": "2026-12-09T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/decked-out-collection-great-on-handheld-holiday-encore"
+    },
+    {
+      "title": "Moonlighter: Complete Edition",
+      "service": "humble_bundle",
+      "start": "2026-12-06",
+      "note": "Holiday Encore 2026: Decked Out Collection:Great on Handheld (Humble Bundle)",
+      "end": "2026-12-09T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/decked-out-collection-great-on-handheld-holiday-encore"
+    },
+    {
+      "title": "Backpack Hero",
+      "service": "humble_bundle",
+      "start": "2026-12-06",
+      "note": "Holiday Encore 2026: Decked Out Collection:Great on Handheld (Humble Bundle)",
+      "end": "2026-12-09T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/decked-out-collection-great-on-handheld-holiday-encore"
+    },
+    {
+      "title": "Creatures of Ava",
+      "service": "humble_bundle",
+      "start": "2026-12-06",
+      "note": "Holiday Encore 2026: Decked Out Collection:Great on Handheld (Humble Bundle)",
+      "end": "2026-12-09T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/decked-out-collection-great-on-handheld-holiday-encore"
+    },
+    {
+      "title": "Star Renegades",
+      "service": "humble_bundle",
+      "start": "2026-12-05",
+      "note": "Holiday Encore 2026: MECHA MANIA Bundle (Humble Bundle)",
+      "end": "2026-12-08T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/mecha-mania-holiday-encore"
+    },
+    {
+      "title": "Mech Mechanic Simulator",
+      "service": "humble_bundle",
+      "start": "2026-12-05",
+      "note": "Holiday Encore 2026: MECHA MANIA Bundle (Humble Bundle)",
+      "end": "2026-12-08T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/mecha-mania-holiday-encore"
+    },
+    {
+      "title": "UFO ROBOT GRENDIZER - The Feast of the Wolves",
+      "service": "humble_bundle",
+      "start": "2026-12-05",
+      "note": "Holiday Encore 2026: MECHA MANIA Bundle (Humble Bundle)",
+      "end": "2026-12-08T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/mecha-mania-holiday-encore"
+    },
+    {
+      "title": "Mechabellum",
+      "service": "humble_bundle",
+      "start": "2026-12-05",
+      "note": "Holiday Encore 2026: MECHA MANIA Bundle (Humble Bundle)",
+      "end": "2026-12-08T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/mecha-mania-holiday-encore"
+    },
+    {
+      "title": "Vox Machinae",
+      "service": "humble_bundle",
+      "start": "2026-12-05",
+      "note": "Holiday Encore 2026: MECHA MANIA Bundle (Humble Bundle)",
+      "end": "2026-12-08T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/mecha-mania-holiday-encore"
+    },
+    {
+      "title": "Oblivion Override",
+      "service": "humble_bundle",
+      "start": "2026-12-05",
+      "note": "Holiday Encore 2026: MECHA MANIA Bundle (Humble Bundle)",
+      "end": "2026-12-08T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/mecha-mania-holiday-encore"
+    },
+    {
+      "title": "Project MIKHAIL: A Muv-Luv War Story",
+      "service": "humble_bundle",
+      "start": "2026-12-05",
+      "note": "Holiday Encore 2026: MECHA MANIA Bundle (Humble Bundle)",
+      "end": "2026-12-08T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/mecha-mania-holiday-encore"
+    },
+    {
+      "title": "Bounty Star",
+      "service": "humble_bundle",
+      "start": "2026-12-05",
+      "note": "Holiday Encore 2026: MECHA MANIA Bundle (Humble Bundle)",
+      "end": "2026-12-08T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/mecha-mania-holiday-encore"
+    },
+    {
+      "title": "M.A.S.S. Builder",
+      "service": "humble_bundle",
+      "start": "2026-12-05",
+      "note": "Holiday Encore 2026: MECHA MANIA Bundle (Humble Bundle)",
+      "end": "2026-12-08T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/mecha-mania-holiday-encore"
+    },
+    {
+      "title": "Hidden around the World",
+      "service": "epic",
+      "start": "2026-12-04"
+    },
+    {
+      "title": "A Short Hike",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Wholesome Snack 2026: Showcase Bundle (Humble Bundle)",
+      "end": "2026-12-26T05:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/wholesome-snack-2026-showcase-bundle"
+    },
+    {
+      "title": "ODDADA",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Wholesome Snack 2026: Showcase Bundle (Humble Bundle)",
+      "end": "2026-12-26T05:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/wholesome-snack-2026-showcase-bundle"
+    },
+    {
+      "title": "The Shape of Things",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Wholesome Snack 2026: Showcase Bundle (Humble Bundle)",
+      "end": "2026-12-26T05:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/wholesome-snack-2026-showcase-bundle"
+    },
+    {
+      "title": "Station to Station",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Wholesome Snack 2026: Showcase Bundle (Humble Bundle)",
+      "end": "2026-12-26T05:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/wholesome-snack-2026-showcase-bundle"
+    },
+    {
+      "title": "Flock",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Wholesome Snack 2026: Showcase Bundle (Humble Bundle)",
+      "end": "2026-12-26T05:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/wholesome-snack-2026-showcase-bundle"
+    },
+    {
+      "title": "Magical Delicacy",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Wholesome Snack 2026: Showcase Bundle (Humble Bundle)",
+      "end": "2026-12-26T05:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/wholesome-snack-2026-showcase-bundle"
+    },
+    {
+      "title": "Tall Trails",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Wholesome Snack 2026: Showcase Bundle (Humble Bundle)",
+      "end": "2026-12-26T05:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/wholesome-snack-2026-showcase-bundle"
+    },
+    {
+      "title": "Gemporium: A Cute Mining Sim",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Wholesome Snack 2026: Showcase Bundle (Humble Bundle)",
+      "end": "2026-12-26T05:00:15.000Z",
+      "url": "https://www.humblebundle.com/games/wholesome-snack-2026-showcase-bundle"
+    },
+    {
+      "title": "Disco Elysium - The Final Cut",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Award Nomination Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-26T05:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/award-nomination-bundle-2026"
+    },
+    {
+      "title": "Before Your Eyes - Deluxe Edition",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Award Nomination Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-26T05:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/award-nomination-bundle-2026"
+    },
+    {
+      "title": "Scorn",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Award Nomination Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-26T05:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/award-nomination-bundle-2026"
+    },
+    {
+      "title": "Tchia",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Award Nomination Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-26T05:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/award-nomination-bundle-2026"
+    },
+    {
+      "title": "Citizen Sleeper",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Award Nomination Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-26T05:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/award-nomination-bundle-2026"
+    },
+    {
+      "title": "A Space For The Unbound",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Award Nomination Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-26T05:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/award-nomination-bundle-2026"
+    },
+    {
+      "title": "HUMANKIND™ - Definitive Edition",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Award Nomination Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-26T05:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/award-nomination-bundle-2026"
+    },
+    {
+      "title": "Amerzone - The Explorer's Legacy",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Onirism",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Carnival Hunt",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Mole",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Under The Island",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Mr. Sleepy Man",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Infection Free Zone",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "False Hero",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Windswept",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Tales of Seikyu",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Republic of Pirates",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Celestial Return",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Decktamer",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Wax Heads",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "KARMA: The Dark World",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Restaurats",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Winter Burrow",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "SLEEP AWAKE",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Dreadline Express",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Fallout 76: Gleaming Depths Deluxe Edition",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "A.I.L.A",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Monster Crown: Sin Eater",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "HR: Human Remains",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Cursemark",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Okko The Exiled",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Sucker for Love: Crush Landing",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Secrets of Velendar Castle - Escape Room",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Static Dread: The Submarine",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Better Mart Simulator",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Bus Flipper + Supporter Pack",
+      "service": "fanatical_bundle",
+      "start": "2026-12-04",
+      "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
+      "end": "2027-01-27T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
     {
       "title": "Die Young",
       "service": "other",
