@@ -1,6 +1,841 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-11",
   "records": [
+    {
+      "title": "Skull and Bones Deluxe Edition",
+      "service": "epic",
+      "start": "2026-12-10"
+    },
+    {
+      "title": "Streets of Rage 4",
+      "service": "humble_bundle",
+      "start": "2026-12-10",
+      "note": "Holiday Encore 2026: Humble 15: Ready Player One... and Two (Humble Bundle)",
+      "end": "2026-12-13T17:00:53.000Z",
+      "url": "https://www.humblebundle.com/games/humble-15th-anniversary-ready-player-one-and-two-holiday-encore"
+    },
+    {
+      "title": "We Were Here Forever",
+      "service": "humble_bundle",
+      "start": "2026-12-10",
+      "note": "Holiday Encore 2026: Humble 15: Ready Player One... and Two (Humble Bundle)",
+      "end": "2026-12-13T17:00:53.000Z",
+      "url": "https://www.humblebundle.com/games/humble-15th-anniversary-ready-player-one-and-two-holiday-encore"
+    },
+    {
+      "title": "Friends vs Friends: Deluxe Edition",
+      "service": "humble_bundle",
+      "start": "2026-12-10",
+      "note": "Holiday Encore 2026: Humble 15: Ready Player One... and Two (Humble Bundle)",
+      "end": "2026-12-13T17:00:53.000Z",
+      "url": "https://www.humblebundle.com/games/humble-15th-anniversary-ready-player-one-and-two-holiday-encore"
+    },
+    {
+      "title": "Vellum",
+      "service": "humble_bundle",
+      "start": "2026-12-10",
+      "note": "Holiday Encore 2026: Humble 15: Ready Player One... and Two (Humble Bundle)",
+      "end": "2026-12-13T17:00:53.000Z",
+      "url": "https://www.humblebundle.com/games/humble-15th-anniversary-ready-player-one-and-two-holiday-encore"
+    },
+    {
+      "title": "Storebound",
+      "service": "humble_bundle",
+      "start": "2026-12-10",
+      "note": "Holiday Encore 2026: Humble 15: Ready Player One... and Two (Humble Bundle)",
+      "end": "2026-12-13T17:00:53.000Z",
+      "url": "https://www.humblebundle.com/games/humble-15th-anniversary-ready-player-one-and-two-holiday-encore"
+    },
+    {
+      "title": "MIMESIS",
+      "service": "humble_bundle",
+      "start": "2026-12-10",
+      "note": "Holiday Encore 2026: Humble 15: Ready Player One... and Two (Humble Bundle)",
+      "end": "2026-12-13T17:00:53.000Z",
+      "url": "https://www.humblebundle.com/games/humble-15th-anniversary-ready-player-one-and-two-holiday-encore"
+    },
+    {
+      "title": "TTPK (Stove)",
+      "service": "other",
+      "start": "2026-12-09"
+    },
+    {
+      "title": "PInlody Midnight Gold",
+      "service": "epic",
+      "start": "2026-12-09"
+    },
+    {
+      "title": "Wondering Heart",
+      "service": "epic",
+      "start": "2026-12-09"
+    },
+    {
+      "title": "Call of Juarez: Gunslinger",
+      "service": "steam_free",
+      "start": "2026-12-09"
+    },
+    {
+      "title": "Arizona Sunshine® 2 Deluxe Edition",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "Guardians Frontline",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "Guardians Frontline - Federation Supporter Pack",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "Guardians Frontline - Federation Supporter Pack 2",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "The 7th Guest Remake",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "Job Simulator",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "Project Demigod",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "The Midnight Walk",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "Decay",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "Bootstrap Island",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "CONVRGENCE",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "The Upload VR Showcase Bundle (Winter 2026) (Humble Bundle)",
+      "end": "2026-12-29T05:00:41.000Z",
+      "url": "https://www.humblebundle.com/games/upload-vr-winter-2026"
+    },
+    {
+      "title": "Genesis Noir",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "HIVESWAP: ACT 1",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "HIVESWAP: Act 2",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "No Longer Home",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Lacuna - A Sci-Fi Noir Adventure",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Lacuna Soundtrack",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Sticky Business",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Spirit City: Lofi Sessions",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Urban Jungle",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Teeto",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Dobbel Dungeon",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Kokoro Kitchen",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Between Horizons - A Sci-Fi Detective Adventure",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Malys",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Dodo Duckie",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Drywall Eating Simulator",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Women-Led Games Grant Bundle (Humble Bundle)",
+      "end": "2026-12-31T05:00:27.000Z",
+      "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle"
+    },
+    {
+      "title": "Sakura MMO 3",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura MMO 2",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Dungeon",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Swim Club",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura MMO",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Succubus",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Knight 2",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Succubus 2",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Knight 3",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Succubus 3",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura MMO Extra",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Succubus 4",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Forest Girls",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Forest Girls 2",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Forest Girls 3",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Alien",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Succubus 5",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Succubus 6",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Gym Girls",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Succubus 7",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Leveling up girls in another world",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Bunny Girls",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Succubus 8",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Alien 2",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Isekai Adventure",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Isekai Adventure 2",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Succubus 9",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Isekai Adventure 3",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Sakura Bunny Girls 2",
+      "service": "humble_bundle",
+      "start": "2026-12-09",
+      "note": "Holiday Encore 2026: Even Steamier Sakura Special Bundle (Humble Bundle)",
+      "end": "2026-12-16T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/even-steamier-sakura-special-holiday-encore"
+    },
+    {
+      "title": "Nova Drift",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Human: Fall Flat 4-Pack",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Praey for the Gods",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Frostpunk: Game of the Year edition",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Spirit Island",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Brutal Orchestra",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "For The King II",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Islets",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "OPUS: Echo of Starsong - Full Bloom Edition",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Miasma Chronicles",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Endless Monday: Dreams and Deadlines",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Dungeons of Hinterberg",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Everhood 2",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Heroes of Valor",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Skull Horde",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Quantic Dream Triple Pack",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Bomb Rush Cyberfunk - Deluxe Edition",
+      "service": "fanatical_bundle",
+      "start": "2026-12-09",
+      "note": "Build Your Own Indie Legends Bundle (Fanatical)",
+      "end": "2027-01-17T14:00:04.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-indie-legends-bundle"
+    },
+    {
+      "title": "Lone Fungus",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Indie Metroidvania Mayhem Bundle (Humble Bundle)",
+      "end": "2026-12-30T05:00:55.000Z",
+      "url": "https://www.humblebundle.com/games/indie-metroidvania-mayhem"
+    },
+    {
+      "title": "Islets",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Indie Metroidvania Mayhem Bundle (Humble Bundle)",
+      "end": "2026-12-30T05:00:55.000Z",
+      "url": "https://www.humblebundle.com/games/indie-metroidvania-mayhem"
+    },
+    {
+      "title": "HunterX: code name T",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Indie Metroidvania Mayhem Bundle (Humble Bundle)",
+      "end": "2026-12-30T05:00:55.000Z",
+      "url": "https://www.humblebundle.com/games/indie-metroidvania-mayhem"
+    },
+    {
+      "title": "Lone Fungus: Melody of Spores",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Indie Metroidvania Mayhem Bundle (Humble Bundle)",
+      "end": "2026-12-30T05:00:55.000Z",
+      "url": "https://www.humblebundle.com/games/indie-metroidvania-mayhem"
+    },
+    {
+      "title": "INAYAH - Life after Gods",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Indie Metroidvania Mayhem Bundle (Humble Bundle)",
+      "end": "2026-12-30T05:00:55.000Z",
+      "url": "https://www.humblebundle.com/games/indie-metroidvania-mayhem"
+    },
+    {
+      "title": "Tombwater",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Indie Metroidvania Mayhem Bundle (Humble Bundle)",
+      "end": "2026-12-30T05:00:55.000Z",
+      "url": "https://www.humblebundle.com/games/indie-metroidvania-mayhem"
+    },
+    {
+      "title": "Auridia",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Indie Metroidvania Mayhem Bundle (Humble Bundle)",
+      "end": "2026-12-30T05:00:55.000Z",
+      "url": "https://www.humblebundle.com/games/indie-metroidvania-mayhem"
+    },
+    {
+      "title": "Torment: Tides of Numenera",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "UnderRail",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "Balrum",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "Gamedec - Definitive Edition",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "Black Geyser: Couriers of Darkness",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "SKALD: Against the Black Priory Deluxe Edition",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "Pathfinder: Wrath of the Righteous - Game of the Year Edition",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "Black Geyser: Couriers of Darkness - Tales of the Moon Cult",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "Warhammer 40,000: Rogue Trader",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "Warhammer 40000 Rogue Trader Season Pass",
+      "service": "humble_bundle",
+      "start": "2026-12-08",
+      "note": "Holiday Encore 2026: CRPG Pack Isometric Immersion Bundle (Humble Bundle)",
+      "end": "2026-12-15T16:59:58.000Z",
+      "url": "https://www.humblebundle.com/games/crpg-pack-isometric-immersion-holiday-encore"
+    },
+    {
+      "title": "Medieval Kingdom Wars",
+      "service": "other",
+      "start": "2026-12-08",
+      "note": "Curious Worlds Bundle (PlanetPlay)",
+      "url": "https://planetplay.com/gb/store/bundle/6b16c0092714897ef4c3916e/"
+    },
+    {
+      "title": "Puzzles For Clef",
+      "service": "other",
+      "start": "2026-12-08",
+      "note": "Curious Worlds Bundle (PlanetPlay)",
+      "url": "https://planetplay.com/gb/store/bundle/6b16c0092714897ef4c3916e/"
+    },
+    {
+      "title": "Hello Goodboy",
+      "service": "other",
+      "start": "2026-12-08",
+      "note": "Curious Worlds Bundle (PlanetPlay)",
+      "url": "https://planetplay.com/gb/store/bundle/6b16c0092714897ef4c3916e/"
+    },
+    {
+      "title": "Asterogues",
+      "service": "other",
+      "start": "2026-12-08",
+      "note": "Curious Worlds Bundle (PlanetPlay)",
+      "url": "https://planetplay.com/gb/store/bundle/6b16c0092714897ef4c3916e/"
+    },
+    {
+      "title": "The Hungry Fly",
+      "service": "other",
+      "start": "2026-12-08",
+      "note": "Curious Worlds Bundle (PlanetPlay)",
+      "url": "https://planetplay.com/gb/store/bundle/6b16c0092714897ef4c3916e/"
+    },
+    {
+      "title": "Graphite",
+      "service": "other",
+      "start": "2026-12-08",
+      "note": "Curious Worlds Bundle (PlanetPlay)",
+      "url": "https://planetplay.com/gb/store/bundle/6b16c0092714897ef4c3916e/"
+    },
     {
       "title": "Zi",
       "service": "epic",
@@ -847,6 +1682,126 @@
       "note": "Build Your Own Prestige Collection (XL Edition) (Fanatical)",
       "end": "2027-01-27T15:00:00.000Z",
       "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"
+    },
+    {
+      "title": "Viewfinder",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Award Nomination Bundle 2026 (Humble Bundle)",
+      "end": "2026-12-26T05:00:50.000Z",
+      "url": "https://www.humblebundle.com/games/award-nomination-bundle-2026"
+    },
+    {
+      "title": "Fashioning Little Miss Lonesome",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "MAMIYA",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "Bakumatsu Renka SHINSENGUMI",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "A Date with Death Deluxe Edition",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "OZMAFIA!!",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "DesperaDrops",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "Steam Prison",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "Nightshade／百花百狼",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "​Our Life: Beginnings & Always - Step 2 Expansion",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "​Our Life: Beginnings & Always - Step 1 Expansion",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "​Our Life: Beginnings & Always - Step 3 Expansion",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "​Our Life: Beginnings & Always - Cove Wedding Story",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "Our Life: Beginnings & Always - Derek's Story",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
+    },
+    {
+      "title": "Our Life: Beginnings & Always - Baxter's Story",
+      "service": "humble_bundle",
+      "start": "2026-12-04",
+      "note": "Holiday Encore 2026: Handsome Husbandos Bundle (Humble Bundle)",
+      "end": "2026-12-12T17:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/handsome-husbandos-holiday-encore"
     },
     {
       "title": "Die Young",
