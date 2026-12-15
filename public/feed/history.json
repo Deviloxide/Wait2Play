@@ -1,6 +1,234 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-15",
   "records": [
+    {
+      "title": "Hellpoint",
+      "service": "other",
+      "start": "2026-12-15",
+      "note": "Dodge 'n Roll Soulslike Bundle (GreenManGaming)",
+      "end": "2027-01-05T18:00:00.000Z",
+      "url": "https://bundles.greenmangaming.com/bundles/dodge-n-roll-soulslike-bundle/"
+    },
+    {
+      "title": "Unsighted",
+      "service": "other",
+      "start": "2026-12-15",
+      "note": "Dodge 'n Roll Soulslike Bundle (GreenManGaming)",
+      "end": "2027-01-05T18:00:00.000Z",
+      "url": "https://bundles.greenmangaming.com/bundles/dodge-n-roll-soulslike-bundle/"
+    },
+    {
+      "title": "Pharaonic",
+      "service": "other",
+      "start": "2026-12-15",
+      "note": "Dodge 'n Roll Soulslike Bundle (GreenManGaming)",
+      "end": "2027-01-05T18:00:00.000Z",
+      "url": "https://bundles.greenmangaming.com/bundles/dodge-n-roll-soulslike-bundle/"
+    },
+    {
+      "title": "Soulstice",
+      "service": "other",
+      "start": "2026-12-15",
+      "note": "Dodge 'n Roll Soulslike Bundle (GreenManGaming)",
+      "end": "2027-01-05T18:00:00.000Z",
+      "url": "https://bundles.greenmangaming.com/bundles/dodge-n-roll-soulslike-bundle/"
+    },
+    {
+      "title": "Asterigos: Curse of the Stars",
+      "service": "other",
+      "start": "2026-12-15",
+      "note": "Dodge 'n Roll Soulslike Bundle (GreenManGaming)",
+      "end": "2027-01-05T18:00:00.000Z",
+      "url": "https://bundles.greenmangaming.com/bundles/dodge-n-roll-soulslike-bundle/"
+    },
+    {
+      "title": "Morbid: The Lords of Ire",
+      "service": "other",
+      "start": "2026-12-15",
+      "note": "Dodge 'n Roll Soulslike Bundle (GreenManGaming)",
+      "end": "2027-01-05T18:00:00.000Z",
+      "url": "https://bundles.greenmangaming.com/bundles/dodge-n-roll-soulslike-bundle/"
+    },
+    {
+      "title": "Bunnyhop",
+      "service": "epic",
+      "start": "2026-12-14"
+    },
+    {
+      "title": "Letter Quest: Grimm's Journey Remastered Steam",
+      "service": "steam_free",
+      "start": "2026-12-14"
+    },
+    {
+      "title": "A Light in the Dark",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Late-Night Visual Novels: Lo-Fi & Heart Beats (Humble Bundle)",
+      "end": "2027-01-02T04:59:53.000Z",
+      "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats"
+    },
+    {
+      "title": "Adventure of a Lifetime",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Late-Night Visual Novels: Lo-Fi & Heart Beats (Humble Bundle)",
+      "end": "2027-01-02T04:59:53.000Z",
+      "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats"
+    },
+    {
+      "title": "The Language of Love",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Late-Night Visual Novels: Lo-Fi & Heart Beats (Humble Bundle)",
+      "end": "2027-01-02T04:59:53.000Z",
+      "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats"
+    },
+    {
+      "title": "ef - the first tale.",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Late-Night Visual Novels: Lo-Fi & Heart Beats (Humble Bundle)",
+      "end": "2027-01-02T04:59:53.000Z",
+      "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats"
+    },
+    {
+      "title": "Twofold",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Late-Night Visual Novels: Lo-Fi & Heart Beats (Humble Bundle)",
+      "end": "2027-01-02T04:59:53.000Z",
+      "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats"
+    },
+    {
+      "title": "Chill with You : Lo-Fi Story",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Late-Night Visual Novels: Lo-Fi & Heart Beats (Humble Bundle)",
+      "end": "2027-01-02T04:59:53.000Z",
+      "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats"
+    },
+    {
+      "title": "Bokuten - Why I Became an Angel",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Late-Night Visual Novels: Lo-Fi & Heart Beats (Humble Bundle)",
+      "end": "2027-01-02T04:59:53.000Z",
+      "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats"
+    },
+    {
+      "title": "ef - the latter tale.",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Late-Night Visual Novels: Lo-Fi & Heart Beats (Humble Bundle)",
+      "end": "2027-01-02T04:59:53.000Z",
+      "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats"
+    },
+    {
+      "title": "fault - StP - LIGHTKRAVTE",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Late-Night Visual Novels: Lo-Fi & Heart Beats (Humble Bundle)",
+      "end": "2027-01-02T04:59:53.000Z",
+      "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats"
+    },
+    {
+      "title": "Jalopy",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "SpeedRunners",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "Guts and Glory",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "Xenon Racer",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "All-Star Fruit Racing",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "GRIP: Combat Racing",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "ClusterTruck",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "DRIFT ISLAND",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "DEADLINE DELIVERY",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "#DRIVE Rally",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "Formula Legends - Formula E: Electric Evolution Bundle",
+      "service": "humble_bundle",
+      "start": "2026-12-12",
+      "note": "Full Throttle Racing Bundle (Humble Bundle)",
+      "end": "2027-01-02T05:00:00.000Z",
+      "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle"
+    },
+    {
+      "title": "Horn",
+      "service": "epic",
+      "start": "2026-12-11"
+    },
+    {
+      "title": "Will Glow the Wisp (itchio)",
+      "service": "other",
+      "start": "2026-12-11"
+    },
     {
       "title": "Skull and Bones Deluxe Edition",
       "service": "epic",
