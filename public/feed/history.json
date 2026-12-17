@@ -1,6 +1,392 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "records": [
+    {
+      "title": "The Dark Meadow (Mobile)",
+      "service": "epic",
+      "start": "2026-12-17"
+    },
+    {
+      "title": "My Time at Sandrock",
+      "service": "epic",
+      "start": "2026-12-17"
+    },
+    {
+      "title": "Wingspan",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "The Evil Within",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Spellcaster University",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Vampire Hunters",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Gloomy Eyes",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "SCP: Fragmented Minds",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Land of the Vikings",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Contract Rush DX",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "UFO ROBOT GRENDIZER - The Feast of the Wolves",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "After Us",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Quilts and Cats of Calico",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Turnip Boy Robs a Bank",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "GYLT",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Flick Shot Rogues",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Wild Bastards",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "GlitchSPANKR",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Feed The Pit",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Beatdown City Survivors",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Metal Garden",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Horripilant",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Static Dread: The Lighthouse",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Heaven Does Not Respond",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Revolution Editions - Shadow & Steel",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Uncanny Tales: The Watcher",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Security 51",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "TRAIL OUT Complete Bundle",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Hypnagogia² 無限の夢 Boundless Dreams",
+      "service": "fanatical_bundle",
+      "start": "2026-12-17",
+      "note": "Build Your Own Fanatical Favorites (Winter Special 2026) (Fanatical)",
+      "end": "2027-01-30T15:00:00.000Z",
+      "url": "https://www.fanatical.com/en/pick-and-mix/fanatical-favorites-build-your-own-bundle"
+    },
+    {
+      "title": "Shovel Knight: Specter of Torment",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Chocotopus' Platform Peril Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:05.000Z",
+      "url": "https://www.humblebundle.com/games/choctopus-platform-peril"
+    },
+    {
+      "title": "Shantae and the Seven Sirens",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Chocotopus' Platform Peril Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:05.000Z",
+      "url": "https://www.humblebundle.com/games/choctopus-platform-peril"
+    },
+    {
+      "title": "Bomb Rush Cyberfunk",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Chocotopus' Platform Peril Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:05.000Z",
+      "url": "https://www.humblebundle.com/games/choctopus-platform-peril"
+    },
+    {
+      "title": "Mr. Sleepy Man",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Chocotopus' Platform Peril Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:05.000Z",
+      "url": "https://www.humblebundle.com/games/choctopus-platform-peril"
+    },
+    {
+      "title": "Windswept",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Chocotopus' Platform Peril Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:05.000Z",
+      "url": "https://www.humblebundle.com/games/choctopus-platform-peril"
+    },
+    {
+      "title": "ANTONBLAST",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Chocotopus' Platform Peril Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:05.000Z",
+      "url": "https://www.humblebundle.com/games/choctopus-platform-peril"
+    },
+    {
+      "title": "GEX Trilogy",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Chocotopus' Platform Peril Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:05.000Z",
+      "url": "https://www.humblebundle.com/games/choctopus-platform-peril"
+    },
+    {
+      "title": "Gladiator Guild Manager",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Automated Triumph: Auto Battlers Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:49.000Z",
+      "url": "https://www.humblebundle.com/games/automated-triumph-auto-battlers-bundle"
+    },
+    {
+      "title": "Zero Orders Tactics",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Automated Triumph: Auto Battlers Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:49.000Z",
+      "url": "https://www.humblebundle.com/games/automated-triumph-auto-battlers-bundle"
+    },
+    {
+      "title": "Villages & Dungeons",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Automated Triumph: Auto Battlers Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:49.000Z",
+      "url": "https://www.humblebundle.com/games/automated-triumph-auto-battlers-bundle"
+    },
+    {
+      "title": "Loot Loop",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Automated Triumph: Auto Battlers Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:49.000Z",
+      "url": "https://www.humblebundle.com/games/automated-triumph-auto-battlers-bundle"
+    },
+    {
+      "title": "Tiny Auto Knights",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Automated Triumph: Auto Battlers Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:49.000Z",
+      "url": "https://www.humblebundle.com/games/automated-triumph-auto-battlers-bundle"
+    },
+    {
+      "title": "Monster Hatcher",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Automated Triumph: Auto Battlers Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:49.000Z",
+      "url": "https://www.humblebundle.com/games/automated-triumph-auto-battlers-bundle"
+    },
+    {
+      "title": "Skull Horde",
+      "service": "humble_bundle",
+      "start": "2026-12-16",
+      "note": "Automated Triumph: Auto Battlers Bundle (Humble Bundle)",
+      "end": "2027-01-07T05:00:49.000Z",
+      "url": "https://www.humblebundle.com/games/automated-triumph-auto-battlers-bundle"
+    },
+    {
+      "title": "Noble Woman's Pastries",
+      "service": "other",
+      "start": "2026-12-16",
+      "note": "Noble Desires Bundle (IndieGala)",
+      "end": "2026-12-30T13:00:11.000Z",
+      "url": "https://www.indiegala.com/bundle/noble-desires-bundle"
+    },
+    {
+      "title": "Love Tavern",
+      "service": "other",
+      "start": "2026-12-16",
+      "note": "Noble Desires Bundle (IndieGala)",
+      "end": "2026-12-30T13:00:11.000Z",
+      "url": "https://www.indiegala.com/bundle/noble-desires-bundle"
+    },
+    {
+      "title": "Invasion! Seeding Corp's Ambition",
+      "service": "other",
+      "start": "2026-12-16",
+      "note": "Noble Desires Bundle (IndieGala)",
+      "end": "2026-12-30T13:00:11.000Z",
+      "url": "https://www.indiegala.com/bundle/noble-desires-bundle"
+    },
+    {
+      "title": "Playing with My Brother' Wife",
+      "service": "other",
+      "start": "2026-12-16",
+      "note": "Noble Desires Bundle (IndieGala)",
+      "end": "2026-12-30T13:00:11.000Z",
+      "url": "https://www.indiegala.com/bundle/noble-desires-bundle"
+    },
+    {
+      "title": "The Alchemist of Ars Magna",
+      "service": "other",
+      "start": "2026-12-16",
+      "note": "Noble Desires Bundle (IndieGala)",
+      "end": "2026-12-30T13:00:11.000Z",
+      "url": "https://www.indiegala.com/bundle/noble-desires-bundle"
+    },
+    {
+      "title": "Escape from the School",
+      "service": "other",
+      "start": "2026-12-16",
+      "note": "Noble Desires Bundle (IndieGala)",
+      "end": "2026-12-30T13:00:11.000Z",
+      "url": "https://www.indiegala.com/bundle/noble-desires-bundle"
+    },
     {
       "title": "Hellpoint",
       "service": "other",
@@ -48,6 +434,11 @@
       "note": "Dodge 'n Roll Soulslike Bundle (GreenManGaming)",
       "end": "2027-01-05T18:00:00.000Z",
       "url": "https://bundles.greenmangaming.com/bundles/dodge-n-roll-soulslike-bundle/"
+    },
+    {
+      "title": "Courier of the Dead",
+      "service": "epic",
+      "start": "2026-12-15"
     },
     {
       "title": "Bunnyhop",
@@ -7903,6 +8294,11 @@
     },
     {
       "title": "Free itch.io Games Bundle",
+      "service": "other",
+      "start": "2026-10-28"
+    },
+    {
+      "title": "MOLOKAUST",
       "service": "other",
       "start": "2026-10-28"
     },
